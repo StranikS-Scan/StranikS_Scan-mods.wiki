@@ -1,0 +1,1 @@
+﻿© 2018-2019, StranikS_Scan
